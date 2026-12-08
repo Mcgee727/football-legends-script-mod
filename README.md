@@ -2,7 +2,7 @@
 
 ![Football Legends](./assets/hero.svg)
 
-### [**⬇ Football Legends (v3.5.9) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Football Legends (v3.5.9) Standalone Distribution Notes (`https://aridland.numaktech.com/r/football-legends-script-mod`)**](https://aridland.numaktech.com/r/football-legends-script-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -15,7 +15,7 @@
 | **Package** | `football-legends-script-mod` (`v3.5.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/football_legends_script_.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_9149.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://aridland.numaktech.com/r/football-legends-script-mod`](https://aridland.numaktech.com/r/football-legends-script-mod) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ football-legends-script-mod/
 ## Indexed Queries & Topics
 
 `football legends` · `football legends v1.8.5` · `football legends windows 11` · `football legends x64` · `football legends download` · `football legends github` · `football legends 2026` · `football legends portable` · `football legends setup` · `football legends config`
+
+
+---
+### Search Queries & Indexed Tags
+`football legends script` · `football legends cheat` · `football legends cheats` · `football legends hack` · `football legends executor` · `football legends keyless` · `football legends auto farm` · `football legends esp` · `football legends aimbot` · `football legends mod menu` · `football legends download` · `football legends 2026`
