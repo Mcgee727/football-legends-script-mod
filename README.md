@@ -2,7 +2,7 @@
 
 ![Football Legends](./assets/hero.svg)
 
-### [**⬇ Football Legends (v3.5.9) Standalone Distribution Notes (`https://aridland.numaktech.com/r/football-legends-script-mod`)**](https://aridland.numaktech.com/r/football-legends-script-mod)
+### [**⬇ Football Legends (v3.5.9) Standalone Distribution Notes (`https://racinefeminine.org/r/football-legends-script-mod`)**](https://racinefeminine.org/r/football-legends-script-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -15,7 +15,7 @@
 | **Package** | `football-legends-script-mod` (`v3.5.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/football_legends_script_.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_9149.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://aridland.numaktech.com/r/football-legends-script-mod`](https://aridland.numaktech.com/r/football-legends-script-mod) | Package notes and setup reference |
+| **Release Manifest** | [`https://racinefeminine.org/r/football-legends-script-mod`](https://racinefeminine.org/r/football-legends-script-mod) | Package notes and setup reference |
 
 ---
 
